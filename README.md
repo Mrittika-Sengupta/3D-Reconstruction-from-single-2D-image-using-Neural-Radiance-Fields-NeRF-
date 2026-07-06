@@ -15,6 +15,7 @@ This project presents a deep learning approach for reconstructing 3D scenes from
 - RGB image and depth map rendering
 - Training and validation pipeline
 - Performance evaluation using PSNR and MSE
+  
 
 ## Technologies
 
